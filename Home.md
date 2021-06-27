@@ -42,6 +42,12 @@ You can use a rotation block, to create a pattern in all possible rotations arou
 
 ## Blocks
 
+### Automata
+
+#### Recipe
+
+#### Usage
+
 ## Patterns
 
 ## Advanced
