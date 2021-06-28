@@ -9,7 +9,9 @@ It means you can add a block that replaces the blocks around it.
 It decides which blocks to replace with what based on the blocks you put between a start and a termination block. An empty block matches any other block.
 
 Add: Img with pattern
+
 Add: Img before replace
+
 Add: Img after replace
 
 There is special blocks called automata placeholder. If you add it to the replacement blocks, when the automata do the replacement it will add an automata block instead of the replacement. This automata will also do the same replacement on the next tick.
