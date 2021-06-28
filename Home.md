@@ -74,6 +74,99 @@ TODO: Add recipe image
 
 ### Automata placeholder
 
+TODO: Add block image
+
+#### Recipe
+
+TODO: Add recipe image
+
+#### Usage
+
+### Air placeholder
+
+TODO: Add block image
+
+#### Recipe
+
+TODO: Add recipe image
+
+#### Usage
+
+### Water placeholder
+
+TODO: Add block image
+
+#### Recipe
+
+TODO: Add recipe image
+
+#### Usage
+
+### Lava placeholder
+
+TODO: Add block image
+
+#### Recipe
+
+TODO: Add recipe image
+
+#### Usage
+
+### Bedrock placeholder
+
+TODO: Add block image
+
+#### Recipe
+
+TODO: Add recipe image
+
+#### Usage
+
+### TNT placeholder
+
+TODO: Add block image
+
+#### Recipe
+
+TODO: Add recipe image
+
+#### Usage
+
+
+### Y rotation
+
+TODO: Add block image
+
+#### Recipe
+
+TODO: Add recipe image
+
+#### Usage
+
+### X rotation
+
+TODO: Add block image
+
+#### Recipe
+
+TODO: Add recipe image
+
+#### Usage
+
+### Z rotation
+
+TODO: Add block image
+
+#### Recipe
+
+TODO: Add recipe image
+
+#### Usage
+
+### All rotations
+
+TODO: Add block image
+
 #### Recipe
 
 TODO: Add recipe image
