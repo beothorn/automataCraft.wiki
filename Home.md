@@ -14,7 +14,7 @@ Add: Img before replace
 
 Add: Img after replace
 
-There is special blocks called automata placeholder. If you add it to the replacement blocks, when the automata do the replacement it will add an automata block instead of the replacement. This automata will also do the same replacement on the next tick.
+There is a special blocks called "automata placeholder". If you add it to the replacement blocks, when the automata do the replacement it will add an automata block instead of the replacement. This automata will also do the same replacement on the next tick, and so on, repeatedly.
 
 Add: Img automata replication
 
